@@ -2,7 +2,7 @@
 	"Name": "The Jukebox",
 	"Version": 1794365482,
 	"MaxPerkRepetition": 1,
-	"GlobalNotes": "",
+	"GlobalNotes": "Items gained from Dramaturgy or from searching chests are not allowed to be used",
 	"Tiers": [
 		{
 			"Name": "General",
